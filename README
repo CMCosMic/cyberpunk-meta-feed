@@ -1,1 +1,5 @@
 Cyberpunk TCG Simulator meta feed
+
+feed.json is updated once a day by .github/workflows/feed.yml, which runs collect.mjs: it reads the public
+/meta reports with the same reader and checks as the Chrome Binder Feed extension (report.js, model.js).
+To run it by hand: Actions tab > Daily feed > Run workflow.
